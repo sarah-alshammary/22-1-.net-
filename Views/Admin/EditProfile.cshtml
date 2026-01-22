@@ -1,0 +1,26 @@
+﻿@* @{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+ *@
+<h2>Edit User Profile</h2>
+
+<form method="post" action="@Url.Action("EditProfile","Admin")">
+
+    <div class="form-group">
+        <label>Name</label>
+        <input type="text"
+               class="form-control"
+               name="Name"
+               value="@ViewBag.Name" />
+    </div>
+
+    <div class="form-group">
+        <label>Email</label>
+        <input type="email"
+               class="form-control"
+               name="Email"
+               value="@ViewBag.Email" />
+    </div>
+
+    <button class="btn btn-primary">Save Changes</button>
+</form>
